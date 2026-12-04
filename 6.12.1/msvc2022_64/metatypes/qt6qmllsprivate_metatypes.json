@@ -1,0 +1,893 @@
+[
+    {
+        "classes": [
+            {
+                "className": "QLanguageServerModule",
+                "lineNumber": 30,
+                "object": true,
+                "qualifiedClassName": "QLanguageServerModule",
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "QObject"
+                    }
+                ]
+            },
+            {
+                "className": "QLanguageServer",
+                "enums": [
+                    {
+                        "isClass": true,
+                        "isFlag": false,
+                        "lineNumber": 44,
+                        "name": "RunStatus",
+                        "values": [
+                            "NotInitialized",
+                            "Initialized",
+                            "Stopping",
+                            "WaitingForExit",
+                            "Stopped"
+                        ]
+                    }
+                ],
+                "lineNumber": 39,
+                "object": true,
+                "qualifiedClassName": "QLanguageServer",
+                "signals": [
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "server",
+                                "type": "QLanguageServer*"
+                            }
+                        ],
+                        "index": 0,
+                        "lineNumber": 65,
+                        "name": "clientInitialized",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "index": 1,
+                        "lineNumber": 66,
+                        "name": "exit",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "index": 2,
+                        "lineNumber": 67,
+                        "name": "lifecycleError",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "index": 3,
+                        "lineNumber": 68,
+                        "name": "readNextMessage",
+                        "returnType": "void"
+                    }
+                ],
+                "slots": [
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "d",
+                                "type": "QByteArray"
+                            },
+                            {
+                                "name": "isEndOfMessage",
+                                "type": "bool"
+                            }
+                        ],
+                        "index": 4,
+                        "lineNumber": 63,
+                        "name": "receiveData",
+                        "returnType": "void"
+                    }
+                ],
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "QObject"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "qlanguageserver_p.h",
+        "outputRevision": 69
+    },
+    {
+        "classes": [
+            {
+                "className": "QProcessScheduler",
+                "lineNumber": 27,
+                "object": true,
+                "qualifiedClassName": "QmlLsp::QProcessScheduler",
+                "signals": [
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "id",
+                                "type": "Id"
+                            }
+                        ],
+                        "index": 0,
+                        "lineNumber": 70,
+                        "name": "done",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "id",
+                                "type": "Id"
+                            }
+                        ],
+                        "index": 1,
+                        "lineNumber": 71,
+                        "name": "started",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "id",
+                                "type": "Id"
+                            }
+                        ],
+                        "index": 2,
+                        "lineNumber": 72,
+                        "name": "cancelled",
+                        "returnType": "void"
+                    }
+                ],
+                "slots": [
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "commands",
+                                "type": "QList<Command>"
+                            },
+                            {
+                                "name": "id",
+                                "type": "Id"
+                            }
+                        ],
+                        "index": 3,
+                        "lineNumber": 75,
+                        "name": "schedule",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "id",
+                                "type": "Id"
+                            }
+                        ],
+                        "index": 4,
+                        "lineNumber": 76,
+                        "name": "cancel",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "private",
+                        "index": 5,
+                        "lineNumber": 79,
+                        "name": "processNext",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "private",
+                        "arguments": [
+                            {
+                                "name": "error",
+                                "type": "QProcess::ProcessError"
+                            }
+                        ],
+                        "index": 6,
+                        "lineNumber": 80,
+                        "name": "onErrorOccurred",
+                        "returnType": "void"
+                    }
+                ],
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "QObject"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "qprocessscheduler_p.h",
+        "outputRevision": 69
+    },
+    {
+        "classes": [
+            {
+                "className": "QQmlCodeModel",
+                "lineNumber": 112,
+                "object": true,
+                "qualifiedClassName": "QmlLsp::QQmlCodeModel",
+                "signals": [
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "url",
+                                "type": "QByteArray"
+                            },
+                            {
+                                "name": "policy",
+                                "type": "UpdatePolicy"
+                            }
+                        ],
+                        "index": 0,
+                        "lineNumber": 186,
+                        "name": "updatedSnapshot",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "path",
+                                "type": "QString"
+                            }
+                        ],
+                        "index": 1,
+                        "lineNumber": 187,
+                        "name": "documentationRootPathChanged",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "index": 2,
+                        "lineNumber": 188,
+                        "name": "openUpdateThreadFinished",
+                        "returnType": "void"
+                    }
+                ],
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "QObject"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "qqmlcodemodel_p.h",
+        "outputRevision": 69
+    },
+    {
+        "classes": [
+            {
+                "className": "QQmlCodeModelManager",
+                "lineNumber": 43,
+                "object": true,
+                "qualifiedClassName": "QmlLsp::QQmlCodeModelManager",
+                "signals": [
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "url",
+                                "type": "QByteArray"
+                            },
+                            {
+                                "name": "policy",
+                                "type": "UpdatePolicy"
+                            }
+                        ],
+                        "index": 0,
+                        "lineNumber": 132,
+                        "name": "updatedSnapshot",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "rootUri",
+                                "type": "QByteArray"
+                            }
+                        ],
+                        "index": 1,
+                        "lineNumber": 134,
+                        "name": "backgroundBuildStarted",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "rootUri",
+                                "type": "QByteArray"
+                            }
+                        ],
+                        "index": 2,
+                        "lineNumber": 135,
+                        "name": "backgroundBuildFinished",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "rootUri",
+                                "type": "QByteArray"
+                            }
+                        ],
+                        "index": 3,
+                        "lineNumber": 136,
+                        "name": "backgroundBuildCancelled",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "index": 4,
+                        "lineNumber": 137,
+                        "name": "configurationChanged",
+                        "returnType": "void"
+                    }
+                ],
+                "slots": [
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "exitCode",
+                                "type": "int"
+                            },
+                            {
+                                "name": "exitStatus",
+                                "type": "QProcess::ExitStatus"
+                            }
+                        ],
+                        "index": 5,
+                        "lineNumber": 91,
+                        "name": "onCMakeProberFinished",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "rootUrl",
+                                "type": "QByteArray"
+                            }
+                        ],
+                        "index": 6,
+                        "lineNumber": 92,
+                        "name": "onBuildFinished",
+                        "returnType": "void"
+                    }
+                ],
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "QObject"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "qqmlcodemodelmanager_p.h",
+        "outputRevision": 69
+    },
+    {
+        "classes": [
+            {
+                "className": "QmlCompletionSupport",
+                "lineNumber": 43,
+                "object": true,
+                "qualifiedClassName": "QmlCompletionSupport",
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "QQmlBaseModule<CompletionRequest>"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "qqmlcompletionsupport_p.h",
+        "outputRevision": 69
+    },
+    {
+        "classes": [
+            {
+                "className": "QQmlFindUsagesSupport",
+                "lineNumber": 28,
+                "object": true,
+                "qualifiedClassName": "QQmlFindUsagesSupport",
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "QQmlBaseModule<ReferencesRequest>"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "qqmlfindusagessupport_p.h",
+        "outputRevision": 69
+    },
+    {
+        "classes": [
+            {
+                "className": "QQmlDocumentFormatting",
+                "lineNumber": 34,
+                "object": true,
+                "qualifiedClassName": "QQmlDocumentFormatting",
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "QQmlBaseModule<DocumentFormattingRequest>"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "qqmlformatting_p.h",
+        "outputRevision": 69
+    },
+    {
+        "classes": [
+            {
+                "className": "QmlGoToDefinitionSupport",
+                "lineNumber": 29,
+                "object": true,
+                "qualifiedClassName": "QmlGoToDefinitionSupport",
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "QQmlBaseModule<DefinitionRequest>"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "qqmlgotodefinitionsupport_p.h",
+        "outputRevision": 69
+    },
+    {
+        "classes": [
+            {
+                "className": "QmlGoToTypeDefinitionSupport",
+                "lineNumber": 30,
+                "object": true,
+                "qualifiedClassName": "QmlGoToTypeDefinitionSupport",
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "QQmlBaseModule<TypeDefinitionRequest>"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "qqmlgototypedefinitionsupport_p.h",
+        "outputRevision": 69
+    },
+    {
+        "classes": [
+            {
+                "className": "QQmlHover",
+                "lineNumber": 30,
+                "object": true,
+                "qualifiedClassName": "QQmlHover",
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "QQmlBaseModule<HoverRequest>"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "qqmlhover_p.h",
+        "outputRevision": 69
+    },
+    {
+        "classes": [
+            {
+                "className": "QQmlLanguageServer",
+                "lineNumber": 43,
+                "object": true,
+                "qualifiedClassName": "QmlLsp::QQmlLanguageServer",
+                "slots": [
+                    {
+                        "access": "public",
+                        "index": 0,
+                        "lineNumber": 56,
+                        "name": "exit",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "index": 1,
+                        "lineNumber": 57,
+                        "name": "errorExit",
+                        "returnType": "void"
+                    }
+                ],
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "QLanguageServer"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "qqmllanguageserver_p.h",
+        "outputRevision": 69
+    },
+    {
+        "classes": [
+            {
+                "className": "QmlLintSuggestions",
+                "lineNumber": 33,
+                "object": true,
+                "qualifiedClassName": "QmlLsp::QmlLintSuggestions",
+                "slots": [
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "uri",
+                                "type": "QByteArray"
+                            },
+                            {
+                                "name": "policy",
+                                "type": "UpdatePolicy"
+                            }
+                        ],
+                        "index": 0,
+                        "lineNumber": 40,
+                        "name": "diagnose",
+                        "returnType": "void"
+                    }
+                ],
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "QObject"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "qqmllintsuggestions_p.h",
+        "outputRevision": 69
+    },
+    {
+        "classes": [
+            {
+                "className": "QQmlProgressSupport",
+                "final": true,
+                "lineNumber": 24,
+                "object": true,
+                "qualifiedClassName": "QQmlProgressSupport",
+                "slots": [
+                    {
+                        "access": "private",
+                        "arguments": [
+                            {
+                                "name": "uri",
+                                "type": "QByteArray"
+                            }
+                        ],
+                        "index": 0,
+                        "lineNumber": 61,
+                        "name": "onBackgroundBuildStarted",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "private",
+                        "arguments": [
+                            {
+                                "name": "uri",
+                                "type": "QByteArray"
+                            }
+                        ],
+                        "index": 1,
+                        "lineNumber": 62,
+                        "name": "onBackgroundBuildDone",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "private",
+                        "arguments": [
+                            {
+                                "name": "p",
+                                "type": "QLspSpecification::Notifications::WorkDoneProgressCancelParamsType"
+                            }
+                        ],
+                        "index": 2,
+                        "lineNumber": 63,
+                        "name": "onBackgroundBuildCancelRequested",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "private",
+                        "arguments": [
+                            {
+                                "name": "server",
+                                "type": "QLanguageServer*"
+                            }
+                        ],
+                        "index": 3,
+                        "lineNumber": 65,
+                        "name": "clientInitialized",
+                        "returnType": "void"
+                    }
+                ],
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "QLanguageServerModule"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "qqmlprogresssupport_p.h",
+        "outputRevision": 69
+    },
+    {
+        "classes": [
+            {
+                "className": "QQmlRangeFormatting",
+                "lineNumber": 30,
+                "object": true,
+                "qualifiedClassName": "QQmlRangeFormatting",
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "QQmlBaseModule<RangeFormattingRequest>"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "qqmlrangeformatting_p.h",
+        "outputRevision": 69
+    },
+    {
+        "classes": [
+            {
+                "className": "QQmlRenameSymbolSupport",
+                "lineNumber": 28,
+                "object": true,
+                "qualifiedClassName": "QQmlRenameSymbolSupport",
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "QQmlBaseModule<RenameRequest>"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "qqmlrenamesymbolsupport_p.h",
+        "outputRevision": 69
+    },
+    {
+        "classes": [
+            {
+                "className": "QmlHighlighting",
+                "enums": [
+                    {
+                        "isClass": true,
+                        "isFlag": false,
+                        "lineNumber": 90,
+                        "name": "SemanticTokenProtocolTypes",
+                        "values": [
+                            "Namespace",
+                            "Type",
+                            "Enum",
+                            "Parameter",
+                            "Variable",
+                            "Property",
+                            "EnumMember",
+                            "Method",
+                            "Keyword",
+                            "Comment",
+                            "String",
+                            "Number",
+                            "Regexp",
+                            "Operator",
+                            "Decorator",
+                            "QmlLocalId",
+                            "QmlExternalId",
+                            "QmlRootObjectProperty",
+                            "QmlScopeObjectProperty",
+                            "QmlExternalObjectProperty",
+                            "JsScopeVar",
+                            "JsImportVar",
+                            "JsGlobalVar",
+                            "QmlStateName",
+                            "Field",
+                            "Unknown"
+                        ]
+                    }
+                ],
+                "lineNumber": 30,
+                "namespace": true,
+                "qualifiedClassName": "QmlHighlighting"
+            }
+        ],
+        "inputFile": "qqmlsemantictokens_p.h",
+        "outputRevision": 69
+    },
+    {
+        "classes": [
+            {
+                "className": "TextSynchronization",
+                "lineNumber": 24,
+                "object": true,
+                "qualifiedClassName": "TextSynchronization",
+                "slots": [
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "params",
+                                "type": "QLspSpecification::DidOpenTextDocumentParams"
+                            }
+                        ],
+                        "index": 0,
+                        "lineNumber": 33,
+                        "name": "didOpenTextDocument",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "params",
+                                "type": "QLspSpecification::DidChangeTextDocumentParams"
+                            }
+                        ],
+                        "index": 1,
+                        "lineNumber": 34,
+                        "name": "didDidChangeTextDocument",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "params",
+                                "type": "QLspSpecification::DidCloseTextDocumentParams"
+                            }
+                        ],
+                        "index": 2,
+                        "lineNumber": 35,
+                        "name": "didCloseTextDocument",
+                        "returnType": "void"
+                    }
+                ],
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "QLanguageServerModule"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "qtextsynchronization_p.h",
+        "outputRevision": 69
+    },
+    {
+        "classes": [
+            {
+                "className": "WorkspaceHandlers",
+                "lineNumber": 25,
+                "object": true,
+                "qualifiedClassName": "WorkspaceHandlers",
+                "slots": [
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "type": "QLanguageServer*"
+                            }
+                        ],
+                        "index": 0,
+                        "lineNumber": 36,
+                        "name": "clientInitialized",
+                        "returnType": "void"
+                    }
+                ],
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "QLanguageServerModule"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "qworkspace_p.h",
+        "outputRevision": 69
+    },
+    {
+        "classes": [
+            {
+                "className": "AbstractReader",
+                "lineNumber": 55,
+                "object": true,
+                "qualifiedClassName": "QmlLsp::AbstractReader",
+                "signals": [
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "data",
+                                "type": "QByteArray"
+                            },
+                            {
+                                "name": "canRequestMoreData",
+                                "type": "bool"
+                            }
+                        ],
+                        "index": 0,
+                        "lineNumber": 64,
+                        "name": "receivedData",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "index": 1,
+                        "lineNumber": 65,
+                        "name": "eof",
+                        "returnType": "void"
+                    }
+                ],
+                "slots": [
+                    {
+                        "access": "public",
+                        "index": 2,
+                        "lineNumber": 67,
+                        "name": "readNextMessage",
+                        "returnType": "void"
+                    }
+                ],
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "QObject"
+                    }
+                ]
+            },
+            {
+                "className": "StdinReader",
+                "final": true,
+                "lineNumber": 70,
+                "object": true,
+                "qualifiedClassName": "QmlLsp::StdinReader",
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "fullyQualifiedName": "QmlLsp::AbstractReader",
+                        "name": "AbstractReader"
+                    }
+                ]
+            },
+            {
+                "className": "FileReader",
+                "final": true,
+                "lineNumber": 157,
+                "object": true,
+                "qualifiedClassName": "QmlLsp::FileReader",
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "fullyQualifiedName": "QmlLsp::AbstractReader",
+                        "name": "AbstractReader"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "qmllsmain.cpp",
+        "outputRevision": 69
+    }
+]

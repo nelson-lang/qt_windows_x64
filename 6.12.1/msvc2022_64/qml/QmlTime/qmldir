@@ -1,0 +1,6 @@
+module QmlTime
+export 6.12 1
+typeinfo qmltime.qmltypes
+depends QtQuick auto
+prefer :/qt-project.org/imports/QmlTime/
+

@@ -1,0 +1,5 @@
+#ifndef QT_QTQUICKCONTROLS2WINDOWS_MODULE_H
+#define QT_QTQUICKCONTROLS2WINDOWS_MODULE_H
+#include <QtQuickControls2Windows/QtQuickControls2WindowsDepends>
+#include <QtQuickControls2Windows/qtquickcontrols2windowsversion.h>
+#endif

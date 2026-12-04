@@ -1,0 +1,5 @@
+#ifndef QT_QTQUICKNATIVESTYLE_MODULE_H
+#define QT_QTQUICKNATIVESTYLE_MODULE_H
+#include <QtQuickNativeStyle/QtQuickNativeStyleDepends>
+#include <QtQuickNativeStyle/qtquicknativestyleversion.h>
+#endif
